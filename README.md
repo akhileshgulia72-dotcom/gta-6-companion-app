@@ -1,48 +1,47 @@
 # 🎮 GTA 6 Companion App
 
-A Flutter-based companion application designed to provide GTA 6 fans with useful information, news, characters, vehicles, maps, quizzes, and interactive features in one place.
+[![Get it on Google Play](https://img.shields.io/badge/Google%20Play-Download-green?logo=google-play)](https://play.google.com/store/apps/details?id=com.akhileshgulia.gta6companion)
 
- 📱 Features
+A Flutter-based companion app for GTA 6 fans — news, release countdown, characters, vehicles, interactive maps, quizzes and lucky draw, all in one place.
+
+**📲 100K+ installs · ⭐ 4.1 rating on Google Play**
+
+## 📱 Features
 
 - ⏳ GTA 6 release countdown
-- 📰 GTA 6 news section
+- 📰 Latest GTA 6 news
 - 👥 Character information
 - 🚗 Vehicle information
-- 🗺️ Interactive map section
-- 🧠 GTA 6 quiz
-- 🎁 Lucky Draw feature
-- 🎬 Splash screen and custom UI
-- 📱 Responsive Flutter interface
+- 🗺️ Interactive map of Leonida
+- 🧠 GTA 6 quiz with coins
+- 🎁 Lucky draw
 - 🔥 Firebase integration
-- 📢 Rewarded advertising integration
- 🛠️ Tech Stack
+- 📢 Rewarded ads
 
-- **Flutter**
-- **Dart**
-- **Firebase**
-- **Google Mobile Ads**
-- **REST API / News API integration**
-- **Android Studio / VS Code**
-- **Git & GitHub**
+## 📸 Screenshots
 
-## 🏗️ Project Structure
+![GTA 6 Cover](assets/images/gta6cover.jpg)
+![Leonida Map](assets/images/leonida_map.png)
 
-```text
-lib/
-├── main.dart
-├── home_screen.dart
-├── splash_screen.dart
-├── news_service.dart
-├── news_model.dart
-├── characters.dart
-├── map.dart
-├── quiz_home_screen.dart
-├── quiz_screen.dart
-├── questions.dart
-├── lucky_draw_screen.dart
-├── rewarded_ad_service.dart
-├── firebase_api.dart
-└── privacy_policy.dart
+## 🛠️ Tech Stack
 
-assets/
-└── images/
+- **Flutter** & **Dart**
+- **Firebase** (Cloud Messaging)
+- **Google Mobile Ads** (rewarded ads)
+- **REST API** news integration
+
+## 🚀 Getting Started
+
+```bash
+flutter pub get
+flutter run
+```
+
+## ⚠️ Disclaimer
+
+Unofficial fan-made companion app. Not affiliated with, endorsed, or sponsored by Rockstar Games or Take-Two Interactive. GTA and Grand Theft Auto are trademarks of Take-Two Interactive.
+
+## 🔗 Links
+
+- [Google Play](https://play.google.com/store/apps/details?id=com.akhileshgulia.gta6companion)
+- [Developer on GitHub](https://github.com/akhileshgulia72-dotcom)
